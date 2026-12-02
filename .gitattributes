@@ -1,0 +1,4 @@
+Makefile text eol=lf
+*.flr binary
+*.FLR binary
+tests/fixtures/smoke.expected text eol=lf

@@ -1,0 +1,6 @@
+*.exe
+*.pdb
+*.csv
+dist/
+scripts/tmp/
+/build/linux/

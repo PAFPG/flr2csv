@@ -1,0 +1,2 @@
+/* PLACEHOLDER. MEMWATCH 2.71 by Johan Lindh is not redistributed here. It is needed only for 'build.ps1 -BuildType memwatch'. Download memwatch.h from the original project (https://github.com/linkdata/memwatch) and replace this file. */
+#error "memwatch.h is a placeholder. MEMWATCH 2.71 by Johan Lindh is not redistributed here. It is needed only for 'build.ps1 -BuildType memwatch'. Download memwatch.h from the original project (https://github.com/linkdata/memwatch) and replace this file."
